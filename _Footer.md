@@ -6,6 +6,7 @@
   3. 制定Vue编码规范
   4. 配置ESlint+Prettier+TypeScript代码修复与自动检测功能
   5. 前后端数据/接口规范
+  6. codeReview
 ​   
 # 二、前端分支管理/GIT工作流
   1. lint-stage配置
